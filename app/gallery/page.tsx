@@ -377,6 +377,48 @@ export default function Gallery() {
         '/assets/images/Highend Interiors/Residential-16/WhatsApp Image 2026-08-09 at 10.25.27 AM (7).jpeg',
         '/assets/images/Highend Interiors/Residential-16/WhatsApp Image 2026-08-09 at 10.25.27 AM (8).jpeg'
       ]
+    },
+    'Residential-17': {
+      name: 'Residential-17',
+      category: 'residential',
+      images: [
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 1.05.52 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.02 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.04 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.06 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.07 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.09 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.10 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.12 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.13 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.15 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.17 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.18 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.19 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.21 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.23 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.24 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.26 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.27 PM (1).jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.27 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.28 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.30 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.31 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.32 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.34 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.36 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.38 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.39 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.40 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.41 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.43 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.44 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.46 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.47 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.48 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.50 PM.jpeg',
+        '/assets/images/Highend Interiors/Residential-17/WhatsApp Image 2026-08-13 at 12.56.51 PM.jpeg'
+      ]
     }
   }
 
