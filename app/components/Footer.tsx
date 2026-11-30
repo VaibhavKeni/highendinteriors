@@ -118,7 +118,7 @@ export default function Footer() {
             <h5 className="text-primary mb-2 mb-md-3">Follow Us</h5>
             <div className="d-flex gap-2">
               <a 
-                href="https://www.instagram.com/highend_interiors9" 
+                href="https://www.instagram.com/highendinteriors.co.in/" 
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="btn btn-outline-light btn-sm"
