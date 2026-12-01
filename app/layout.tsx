@@ -92,7 +92,7 @@ export default function RootLayout({
                 "closes": "19:00"
               },
               "sameAs": [
-                "https://www.instagram.com/highend_interiors9",
+                "https://www.instagram.com/highendinteriors.co.in/",
                 "https://www.facebook.com/profile.php?id=100063596333131"
               ],
               "priceRange": "₹₹₹",
